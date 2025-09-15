@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Project title -->
+    <title>Model Coffee Shop</title>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- Favorite icon -->
+    <link rel="shortcut icon" href="./assets/img/logo.png" type="image/x-icon">
+
+    <!-- Bootstrap 5 CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Font awesome icons CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <header class="h-auto w-100"><!-- 1.parentContainer -->
+        <nav class="navbar navbar-expand-sm  py-3"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+                <div class="row w-100 align-items-center"><!-- 4.row 1 -->
+                    <!-- <div class="fixed-top"> -->
+
+                    <!-- Left Column (Logo) -->
+                    <div class="col-6">
+                        <a class="navbar-brand" href="#">
+                            <img src="./assets/img/logo.png" alt="Logo" width="50" height="auto">
+                        </a>
+                    </div>
+
+                    <!-- Right Column (Links) -->
+                    <div class="col-6 text-end">
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Features</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Menu</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Gallery</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </nav>
+
+        <!-- carousel  -->
+        <div class="carousel py-2"><!-- component -->
+            <div class="container-fluid"><!-- componentContainer -->
+                <div class="row"><!-- row -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 "><!-- column -->
+                        <div class="h-100 w-100"><!-- subcolumn -->
+
+                            <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+                                <!-- Indicators -->
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                                        class="active"></button>
+                                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+                                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+                                </div>
+
+                                <!-- Slides -->
+                                <div class="carousel-inner">
+
+                                    <!-- Slide 1 -->
+                                    <div class="carousel-item active" data-bs-interval="3000">
+                                        <img src="./assets/img/hero.jpg" class="d-block w-100 carousel-img"
+                                            alt="Slide 1">
+                                        <div class="carousel-caption">
+                                            <h1>Coffee Heaven</h1>
+                                            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Adipisci ipsa
+                                                id
+                                                vero
+                                                perferendis, reiciendis dolores!</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 2 -->
+                                    <div class="carousel-item" data-bs-interval="3000">
+                                        <img src="./assets/img/slide-1.jpg" class="d-block w-100 carousel-img"
+                                            alt="Slide 2">
+                                        <div class="carousel-caption">
+                                            <h1>Morning Bliss</h1>
+                                            <p>Enjoy the finest coffee, crafted to perfection every day.</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 3 -->
+                                    <div class="carousel-item" data-bs-interval="3000">
+                                        <img src="./assets/img/coffee-shop-2.jpeg" class="d-block w-100 carousel-img"
+                                            alt="Slide 3">
+                                        <div class="carousel-caption">
+                                            <h1>Steam & Sip</h1>
+                                            <p>Enjoy the finest coffee, crafted to perfection every day.</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 4 -->
+                                    <div class="carousel-item" data-bs-interval="3000">
+                                        <img src="./assets/img/Coffee-shop.jpg" class="d-block w-100 carousel-img"
+                                            alt="Slide 4">
+                                        <div class="carousel-caption">
+                                            <h1>The Coffee Spot</h1>
+                                            <p>Savor the aroma of perfect coffee moments.</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Slide 5 -->
+                                    <div class="carousel-item" data-bs-interval="3000">
+                                        <img src="./assets/img/slide-2.avif" class="d-block w-100 carousel-img"
+                                            alt="Slide 5">
+                                        <div class="carousel-caption">
+                                            <h1>Cup of Joy</h1>
+                                            <p>Where every sip feels like heaven.</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <!-- Controls -->
+                                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </header>
+
+    <main class="h-auto w-100"><!-- 1.parentContainer -->
+        <section class="ourMenu py-3"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+                <div class="row "><!-- 4.row 1 -->
+
+                    <!-- Left Column (Image) -->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                        <div class="menuBox "><!-- subcolumn -->
+                            <img src="./assets/img/ourmenu.svg" alt="Sample Image">
+                        </div>
+                    </div>
+
+                    <!-- Right Column (Text) -->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                        <div class="menuBox d-flex flex-column justify-content-center align-items-start h-100 w-100">
+                            <!-- subcolumn -->
+                            <h2 class="fs-1 fw-bold">A Cup Of Coffee Can Complete Your Day</h2>
+                            <p class="text-muted">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, esse corrupti.
+                                Incidunt fuga sit numquam est consequatur provident ipsa quidem! Lorem
+                            </p>
+                            <a href="#" class="btn btn-primary">Our Menu</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="card-section mb-4"><!-- component -->
+            <div class="container"><!-- componentContainer -->
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12  "><!-- 5.column 1 -->
+                        <div class="box d-flex flex-column justify-content-center align-items-center h-100 w-100">
+                            <!-- subcolumn -->
+                            <img src="./assets/img/heading.png" class="w-auto h-25 mb-3" alt="Heading Image">
+                            <h2 class="fs-1 fw-bold">Popular Menu</h2>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Row 2: Cards -->
+                <div class="row g-3"><!-- row -->
+
+                    <!-- Card 1 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3 "><!-- column -->
+                        <div class="card  h-100 w-100 card-hover"><!-- subcolumn -->
+                            <img src="./assets/img/Image-1.jpg" class="card-img-top" alt="Luffy">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title mb-2">Varieties of Coffee</h5>
+                                <p class="card-text mb-3">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Saepe,
+                                    adipisci!
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3"><!-- column -->
+                        <div class="card h-100 w-100 card-hover"><!-- subcolumn -->
+                            <img src="./assets/img/Image-2.jpg" class="card-img-top" alt="Zoro">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title mb-2">Varieties of Coffee</h5>
+                                <p class="card-text mb-3">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Saepe,
+                                    adipisci!
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3"><!-- column -->
+                        <div class="card h-100 w-100 card-hover"><!-- subcolumn -->
+                            <img src="./assets/img/Image-3.jpg" class="card-img-top" alt="Sanji">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title mb-2">Varieties of Coffee</h5>
+                                <p class="card-text mb-3">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Saepe,
+                                    adipisci!
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3"><!-- column -->
+                        <div class="card h-100 w-100 card-hover"><!-- subcolumn -->
+                            <img src="./assets/img/Image-4.jpg" class="card-img-top" alt="Nami">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title mb-2">Varieties of Coffee</h5>
+                                <p class="card-text mb-3">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Saepe,
+                                    adipisci!
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- end row -->
+
+            </div><!-- end container -->
+        </section>
+
+
+        <section class="popular py-3"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-12"><!-- 5.column 1 -->
+                        <div class="box d-flex flex-column justify-content-center align-items-center h-100 w-100">
+                            <!-- subcolumn -->
+                            <img src="./assets/img/heading.png" class="w-auto h-25 mb-3" alt="Heading Image">
+                            <h2 class="fs-1 fw-bold">Popular Menu</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-lg-10 mx-auto"><!-- 5.column 1 (centered) -->
+                        <div class="h-100 w-100 justify-content-center"><!-- subcolumn -->
+                            <div class="table-responsive shadow rounded-4 overflow-hidden">
+                                <table class="table table-hover align-middle text-center mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">No</th>
+                                            <th scope="col">Coffee</th>
+                                            <th scope="col">Type</th>
+                                            <th scope="col">⭐ Rating</th>
+                                            <th scope="col">Price</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody >
+                                        <tr>
+                                            <td>1</td>
+                                            <td><strong>Espresso</strong></td>
+                                            <td>Hot</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                            <td><span class="badge bg-brown">$1.50</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td><strong>Cappuccino</strong></td>
+                                            <td>Hot</td>
+                                            <td>⭐⭐⭐⭐</td>
+                                            <td><span class="badge bg-brown">$2.20</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td><strong>Iced Latte</strong></td>
+                                            <td>Cold</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                            <td><span class="badge bg-brown">$2.80</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td><strong>Mocha Frappe</strong></td>
+                                            <td>Cold</td>
+                                            <td>⭐⭐⭐</td>
+                                            <td><span class="badge bg-brown">$3.20</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="card-carousel py-1"><!-- component -->
+            <div class="container"><!-- componentContainer -->
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12  "><!-- 5.column 1 -->
+                        <div class="box d-flex flex-column justify-content-center align-items-center h-100 w-100">
+                            <!-- subcolumn -->
+                            <img src="./assets/img/heading.png" class="w-auto h-25 mb-3" alt="Heading Image">
+                            <h2 class="fs-1 fw-bold">Our Gallery</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="cardCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner">
+
+                        <!-- SLIDE 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-3"><!-- row -->
+
+                                <!-- Card 1 -->
+                                <div class="col-12 col-sm-6 col-md-4"><!-- column -->
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-1.jpg" class="card-img-top"
+                                            alt="Quiet Morning Street">
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="col-12 col-sm-6 col-md-4"><!-- column -->
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-2.jpg" class="card-img-top"
+                                            alt="City Under the Stars">
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="col-12 col-sm-6 col-md-4"><!-- column -->
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-3.jpg" class="card-img-top" alt="Endless Fields">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+
+                                <!-- Card 4 -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-4.jpg" class="card-img-top"
+                                            alt="Sunset in the City">
+                                    </div>
+                                </div>
+
+                                <!-- Card 5 -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-5.jpg" class="card-img-top"
+                                            alt="Quiet Morning Street 2">
+                                    </div>
+                                </div>
+
+                                <!-- Card 6 -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-6.jpg" class="card-img-top" alt="City Lights">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 3 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+
+                                <!-- Card 7 -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-7.jpg" class="card-img-top" alt="Fields at Dusk">
+                                    </div>
+                                </div>
+
+                                <!-- Card 8 -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Image-8.jpg" class="card-img-top" alt="Evening Commute">
+                                    </div>
+                                </div>
+
+                                <!-- Card 9 (optional extra if you have one more image) -->
+                                <div class="col-12 col-sm-6 col-md-4">
+                                    <div class="card h-100 w-100 card-hover">
+                                        <img src="./assets/img/Coffee-shop.jpg" class="card-img-top"
+                                            alt="Gallery Image">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#cardCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#cardCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="team py-3"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12  "><!-- 5.column 1 -->
+                        <div class="box d-flex flex-column justify-content-center align-items-center h-100 w-100">
+                            <!-- subcolumn -->
+                            <img src="./assets/img/heading.png" class="w-auto h-25 mb-3" alt="Heading Image">
+                            <h2 class="fs-1 fw-bold">Our Team</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image + Text -->
+                <div class="row"><!-- 4.row 2 -->
+
+                    <!-- 5.column 1 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_1.jpg" alt="love" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                    <!-- column 2 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_2.jpg" alt="cappu" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                    <!-- column 3 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_3.jpg" alt="mocha" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                    <!-- column 4 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_4.jpg" alt="frapuu" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                    <!-- column 5 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_5.jpg " alt="black" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                    <!-- column 6 -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                        <div class="d-flex flex-column align-items-center justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/team_6.jpg" alt="heart" class="img-fluid mb-2">
+                            <p class="fw-bold">John Deo</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="h-auto w-100"><!-- parentContainer -->
+        <div class="contactUs py-3"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+                <div class="row"><!-- 4.row 1 -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12  "><!-- 5.column 1 -->
+                        <div class="box d-flex flex-column justify-content-center align-items-center h-100 w-100">
+                            <!-- subcolumn -->
+                            <img src="./assets/img/heading.png" class="w-auto h-25 mb-3" alt="Heading Image">
+                            <h2 class="fs-1 fw-bold">Contact Us</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image + Form -->
+                <div class="row align-items-center "><!--  4.row 2-->
+
+                    <!-- Left Column (Image) -->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6 ">
+                        <div class="d-flex justify-content-center"><!-- subcolumn -->
+                            <img src="./assets/img/contact-img (1).jpg" alt="Team Image" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <!-- Right Column (Form) -->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6 ">
+                        <div class="shadow rounded-1 bg-white border border-dark px-4 py-2"><!-- subcolumn -->
+                            <form>
+                                <!-- Name -->
+                                <h3 class="d-flex justify-content-center ">Book A Table</h3>
+                                <div class="mb-3 ">
+                                    <label for="nameInput" class="form-label "></label>
+                                    <input type="text" class="form-control border-dark fs-4 py-3" id="nameInput"
+                                        placeholder="Enter your name ">
+                                </div>
+
+                                <!-- Password -->
+                                <div class="mb-3">
+                                    <label for="passwordInput" class="form-label"></label>
+                                    <input type="number" class="form-control border-dark fs-4 py-3" id="passwordInput"
+                                        placeholder="Enter your password">
+                                </div>
+
+                                <!-- Guests -->
+                                <div class="mb-3">
+                                    <label for="emailInput" class="form-label"></label>
+                                    <input type="email" class="form-control border-dark fs-4 py-3 " id="emailInput"
+                                        placeholder="How Many Guests">
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class=" py-3 d-flex justify-content-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="location py-5"><!-- 2.component -->
+            <div class="container"><!-- 3.componentContainer -->
+
+                <!-- Contact Info 4.row 1-->
+                <div class="row">
+
+                    <!-- Email -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-3 "><!-- 5.column 1 -->
+                        <div
+                            class="card h-100 w-100 border-0 d-flex flex-column justify-content-center align-items-center">
+                            <!-- subcolumn -->
+                            <div class="icons p-2">
+                                <i class="fa-solid fa-envelope text-white rounded-circle fs-3"></i>
+                            </div>
+                            <div class="card-body d-flex flex-column align-items-center">
+                                <h5 class="fw-bold">Our Email</h5>
+                                <p class="card-text mb-0">Shaakshi@gmail.com</p>
+                                <p class="card-text mb-0">Hyhy@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Opening Hours  -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-3"><!-- 5.column 2 -->
+                        <div
+                            class="card h-100 w-100 border-0 d-flex flex-column justify-content-center align-items-center">
+                            <!-- subcolumn -->
+                            <div class="icons p-2">
+                                <i class="fa-solid fa-clock text-white rounded-circle fs-3"></i>
+                            </div>
+                            <div class="card-body d-flex flex-column  align-items-center">
+                                <h5 class=" fw-bold card-text ">Opening Hours</h5>
+                                <p class="card-text mb-0">07:00am - 09:00pm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shop Location -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-3"><!-- 5.column 3 -->
+                        <div
+                            class="card h-100 w-100 border-0 d-flex flex-column justify-content-center align-items-center">
+                            <!-- subcolumn -->
+                            <div class="icons p-2">
+                                <i class="fa-solid fa-location-dot text-white rounded-circle fs-3"></i>
+                            </div>
+                            <div class="card-body d-flex flex-column  align-items-center">
+                                <h5 class="fw-bold">Shop Location</h5>
+                                <p class="card-text mb-0">Mumbai, India - 400101</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phone Numbers -->
+                    <div class="col-12 col-sm-12 col-md-4 col-lg-3"><!-- 5.column 4 -->
+                        <div
+                            class="card h-100 w-100 border-0 d-flex flex-column justify-content-center align-items-center">
+                            <!-- subcolumn -->
+                            <div class="icons p-2">
+                                <i class="fa-solid fa-phone text-white rounded-circle fs-3 "></i>
+                            </div>
+                            <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                                <h5 class="fw-bold">Our Number</h5>
+                                <p class="card-text mb-0">+91-123-456-7890</p>
+                                <p class="card-text mb-0">+91-111-222-3333</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Text -->
+                <div class="row "><!-- 2.row  -->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 "><!-- 5.column  -->
+                        <div
+                            class=" d-flex flex-column justify-content-center align-items-center border-top border-dark py-3">
+                            <!-- subcolumn -->
+                            <div class="Copyright">
+                                © Copyright @ 2022 By
+                                <span class="fw-bold text-primary">Mr. Web Designer</span> | All Rights Reserved
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
